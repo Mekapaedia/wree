@@ -26,7 +26,7 @@ tests: $(EXE)
 	./$(EXE)
 
 $(EXE): $(TEST_OBJ) $(LIB) $(WBBA_LIB)
-	$(CC) $(LDFLAGS) $(WBBA_LIB) -o $@ $^
+	$(CC) $(LDFLAGS) -o $@ $^
 
 $(LIB): $(LIB_OBJ)
 	$(AR) rcs $@ $^
